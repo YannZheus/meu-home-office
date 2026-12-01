@@ -66,6 +66,7 @@ p.lead{color:var(--dim);font-size:16px}
 .inp:focus{border-color:var(--y);outline:none}
 .err{color:var(--r);font-size:13px;min-height:1.2em;margin-bottom:6px}
 .back{background:none;border:0;color:var(--dim);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;margin-top:4px}
+.bp .bimg{position:relative;margin:-4px -4px 12px;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--bg)}.bp .bimg img{width:100%;height:100%;object-fit:cover;display:block}.bp .bimg .tagb{position:absolute;left:10px;top:10px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
 .bp .tagb{display:inline-block;background:var(--hl);color:var(--tx);font-weight:900;font-size:11px;letter-spacing:.08em;padding:4px 9px;border-radius:6px}
 .bp h3{font-size:22px;line-height:1.15;margin:10px 0 6px}
 .bp .why{font-size:15px;margin-bottom:10px}
@@ -73,7 +74,7 @@ p.lead{color:var(--dim);font-size:16px}
 .bp .blk b{display:block;font-size:12px;letter-spacing:.06em;color:var(--y);margin-bottom:3px}
 .bp .blk p,.bp .blk li{font-size:14px}
 .bp ol{padding-left:18px}
-.bp .pr{font-size:13px;color:var(--dim);margin:8px 0 12px}
+.bp .pr{font-size:14px;color:var(--dim);margin:6px 0 14px}.bp .pr b{color:var(--g);font-size:18px}
 .res h3{font-size:26px;line-height:1.1;margin:8px 0 10px}
 .paths{margin:14px 0}
 .path{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
@@ -383,23 +384,23 @@ function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<
   function trilha(p){var s=(p||'').toLowerCase();for(var i=0;i<TRILHAS.length;i++){if(TRILHAS[i][0].test(s))return TRILHAS[i][1]}return null}
 
   var B={
-    trilha:{t:function(){return 'Trilha para quem é '+esc(A.prof)},w:function(){var tr=trilha(A.prof);return 'Você contou que é <b>'+esc(A.prof)+'</b>. Em vez de começar do zero, a trilha mostra os trabalhos de casa que aproveitam o que você já sabe'+(tr?' (trilha <b>'+tr+'</b>)':'')+'.'},
+    trilha:{img:'assets/fotos/kit.jpg',s:'Só os trabalhos que combinam com a sua profissão, na ordem certa.',t:function(){return 'Trilha para quem é '+esc(A.prof)},w:function(){var tr=trilha(A.prof);return 'Você contou que é <b>'+esc(A.prof)+'</b>. Em vez de começar do zero, a trilha mostra os trabalhos de casa que aproveitam o que você já sabe'+(tr?' (trilha <b>'+tr+'</b>)':'')+'.'},
       h:'Pula a parte de tentar de tudo: você vai direto nos trabalhos que combinam com a sua experiência, com vagas da sua área, currículo e perfil já escritos para a sua profissão.',
       e:['Depois da compra, você confirma a sua profissão','Recebe a sua trilha em PDF no WhatsApp','Segue na ordem, do primeiro ao último passo'],
       b:'São 24 trilhas, uma por profissão. Você não lê o que não serve para você.',p:'14,90'},
-    auto:{t:function(){return 'Trilha Automatizada: tarefas de 3 minutos'},w:function(){return 'Você tem <b>'+esc((A.tempo||'').toLowerCase())+'</b> por dia. Dá para avançar todo dia, mesmo com pouco tempo.'},
+    auto:{img:'assets/fotos/celular.jpg',s:'120 tarefas de menos de 3 minutos, uma por vez, no seu celular.',t:function(){return 'Trilha Automatizada: tarefas de 3 minutos'},w:function(){return 'Você tem <b>'+esc((A.tempo||'').toLowerCase())+'</b> por dia. Dá para avançar todo dia, mesmo com pouco tempo.'},
       h:'Transforma o guia em uma lista de tarefas pequenas, uma depois da outra. São 120 tarefas em 30 dias, cada uma leva menos de 3 minutos (ex.: "tire 3 fotos com fundo liso").',
       e:['Abra a planilha no celular','Veja na tela "Hoje" qual é a próxima tarefa','Faça e marque ✓: a linha fica verde e o progresso sobe'],
       b:'Você nunca fica sem saber o que fazer hoje. E vê quanto já andou.',p:'9,90'},
-    ia:{t:function(){return 'Kit IA do Currículo'},w:function(){return /Nunca/.test(A.exp||'')?'Você ainda não trabalhou de casa. O currículo é o primeiro filtro, e a IA escreve com você.':'Quem já tentou e não passou costuma travar no currículo genérico. A IA adapta o seu para cada vaga.'},
+    ia:{img:'assets/fotos/tablet.jpg',s:'Comandos prontos que adaptam seu currículo a cada vaga em 1 minuto.',t:function(){return 'Kit IA do Currículo'},w:function(){return /Nunca/.test(A.exp||'')?'Você ainda não trabalhou de casa. O currículo é o primeiro filtro, e a IA escreve com você.':'Quem já tentou e não passou costuma travar no currículo genérico. A IA adapta o seu para cada vaga.'},
       h:'Comandos prontos de IA (no Claude ou em qualquer IA gratuita) que adaptam seu currículo a cada vaga, escrevem a carta, montam seu perfil no LinkedIn e simulam a entrevista com você.',
       e:['Copie o comando pronto','Cole na IA com o texto da vaga','Receba o currículo ajustado em 1 minuto'],
       b:'Cada candidatura sai com um currículo feito para aquela vaga, sem você escrever tudo de novo.',p:'14,90'},
-    rede:{t:function(){return 'Rede de Contatos Home Office'},w:function(){return /golpe/.test(A.trava||'')?'Você tem medo de golpe. Aqui você recebe só canais oficiais e vagas conferidas.':'Muita vaga nunca chega aos sites: circula entre recrutadores e grupos. Aqui você entra nesses lugares.'},
+    rede:{img:'assets/fotos/rotina.jpg',s:'Canais oficiais de RH, mensagens prontas e o Grupo de Vagas no WhatsApp.',t:function(){return 'Rede de Contatos Home Office'},w:function(){return /golpe/.test(A.trava||'')?'Você tem medo de golpe. Aqui você recebe só canais oficiais e vagas conferidas.':'Muita vaga nunca chega aos sites: circula entre recrutadores e grupos. Aqui você entra nesses lugares.'},
       h:'Os canais oficiais de carreira das maiores empresas de RH e recrutamento do Brasil, mensagens prontas para falar com recrutadores no LinkedIn e pedir indicação, e o <b>Grupo de Vagas Home Office</b> no WhatsApp, com vagas remotas conferidas toda semana.',
       e:['Entre no grupo pelo link que chega no WhatsApp','Toda semana, veja as vagas novas','Use as mensagens prontas para se apresentar'],
       b:'Você para de procurar sozinho e passa a receber vagas. Não prometemos indicação para empresa: mostramos como pedir e onde estar.',p:'17,90'},
-    marca:{t:function(){return 'Kit Marca Pessoal'},w:function(){return 'Recrutador olha seu perfil antes de chamar. Um perfil com cara profissional faz você ser lembrado.'},
+    marca:{img:'assets/fotos/capitulo.jpg',s:'Modelos no Canva para seu perfil ficar com cara profissional.',t:function(){return 'Kit Marca Pessoal'},w:function(){return 'Recrutador olha seu perfil antes de chamar. Um perfil com cara profissional faz você ser lembrado.'},
       h:'Modelos prontos no Canva: currículo visual, banner do LinkedIn, capas e 10 posts para mostrar o que você sabe fazer, com um guia curto de como escrever seu perfil.',
       e:['Abra o modelo no Canva (gratuito)','Troque nome, foto e cores','Baixe e use no LinkedIn e no Instagram'],
       b:'Em uma tarde seu perfil fica com cara de profissional, sem precisar contratar designer.',p:'12,90'}
@@ -453,11 +454,9 @@ function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<
     bar.parentNode.style.visibility='';
     if(q.bump){var b=B[q.bump];
       fb('trackCustom','BumpView',{bump:q.bump});
-      h='<div class="bp"><span class="tagb">ACHAMOS QUE É PARA VOCÊ</span><h3>'+b.t()+'</h3><p class="why">'+b.w()+'</p>'+
-        '<div class="blk"><b>COMO TE AJUDA</b><p>'+b.h+'</p></div>'+
-        '<div class="blk"><b>COMO É FÁCIL DE USAR</b><ol>'+b.e.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></div>'+
-        '<div class="blk"><b>POR QUE É BOM</b><p>'+b.b+'</p></div>'+
-        '<p class="pr">Aparece para você marcar na página de pagamento, por <b>+R$ '+b.p+'</b>. É opcional.</p>'+
+      h='<div class="bp"><div class="bimg"><img src="'+b.img+'" alt="" onerror="this.parentNode.style.display=\'none\'"><span class="tagb">ACHAMOS QUE É PARA VOCÊ</span></div>'+
+        '<h3>'+b.t()+'</h3><p class="why">'+b.s+'</p>'+
+        '<p class="pr"><b>+R$ '+b.p+'</b> · opcional, aparece no pagamento</p>'+
         '<button class="btn" id="qn">Entendi, continuar →</button></div>';
     } else {
       h='<div class="qn">PASSO '+qnum()+' DE '+NQ+'</div><div class="qt">'+tt(q)+'</div>'+(q.sub?'<p class="small" style="margin:-6px 0 12px">'+q.sub+'</p>':'');
