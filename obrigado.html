@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compra confirmada · Kit Meu Home Office</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Nunito,sans-serif;background:#FFF8EC;color:#2B2118;background-image:linear-gradient(#F3E7D1 1px,transparent 1px);background-size:100% 32px}
+.w{max-width:520px;margin:0 auto;padding:36px 18px 60px}.hand{font-family:Caveat;color:#F97316;font-size:28px}h1{font-weight:900;font-size:32px;line-height:1.1;margin:6px 0 12px}
+.hl{background:linear-gradient(transparent 55%,#FDE68A 55%)}p{font-size:16px;line-height:1.5;margin-bottom:12px}
+.card{background:#fff;border:2px dashed #F97316;border-radius:14px;padding:16px;margin:18px 0}
+.btn{display:block;text-align:center;background:#16A34A;color:#fff;font-weight:900;font-size:17px;padding:16px;border-radius:12px;text-decoration:none;box-shadow:0 6px 0 #166534}
+input{width:100%;border:2px solid #2B2118;border-radius:12px;padding:14px;font-size:16px;font-family:inherit;margin:8px 0 12px}
+.s{font-size:13px;color:#6F604D}</style>
+<!-- Meta Pixel -->
+<script>var PIXEL_ID='PIXEL_ID';if(/^\d+$/.test(PIXEL_ID)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView');}</script>
+</head><body><div class="w">
+<div class="hand">deu tudo certo!</div>
+<h1>Seu <span class="hl">Kit Meu Home Office</span> está a caminho</h1>
+<p>O acesso chega no seu <b>e-mail</b> agora e no seu <b>WhatsApp</b> em alguns minutos. Confira também a caixa de spam.</p>
+<div class="card">
+<p><b>Comprou a Trilha da sua profissão?</b> Confirme a sua profissão e mande para nós pelo WhatsApp. A sua trilha chega por lá.</p>
+<input id="prof" placeholder="Sua profissão" maxlength="60">
+<a class="btn" id="wa" href="#" target="_blank" rel="noopener">Enviar no WhatsApp →</a>
+</div>
+<p class="s">Dúvidas sobre o guia: suporte pelo WhatsApp (88) 99791-0423.</p>
+</div>
+<script>
+(function(){var WA='5588997910423',i=document.getElementById('prof'),a=document.getElementById('wa');
+try{localStorage.setItem('kmho_paid','1');var p=localStorage.getItem('kmho_prof');if(p)i.value=p}catch(e){}
+function u(){a.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Oi! Comprei o Kit Meu Home Office. Minha profissão: '+(i.value||''))}
+i.addEventListener('input',u);u();})();
+</script>
+</body></html>
