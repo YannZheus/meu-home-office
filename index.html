@@ -11,163 +11,304 @@
 <meta name="theme-color" content="#FFF8EC">
 <meta name="description" content="Guia visual com 72 maneiras de trabalhar de casa: onde se cadastrar, passo a passo do zero, currículo pronto e golpes a evitar.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FFF8EC;--bg2:#FFFFFF;--line:#E9DCC4;--tx:#2B2118;--dim:#6F604D;--y:#F97316;--hl:#FDE68A;--g:#16A34A;--r:#DC2626}
+:root{--bg:#FFF8EC;--bg2:#FFFFFF;--line:#E9DCC4;--tx:#2B2118;--dim:#6F604D;--y:#F97316;--y2:#C2570C;--hl:#FDE68A;--g:#16A34A;--r:#DC2626;--sh:0 10px 30px rgba(74,52,20,.12)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font-family:Nunito,system-ui,sans-serif;line-height:1.5;background-image:linear-gradient(#F3E7D1 1px,transparent 1px);background-size:100% 32px;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--tx);font-family:Nunito,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
 .wrap{max-width:560px;margin:0 auto;padding:0 18px}
-h1,h2,.disp{font-family:Nunito,sans-serif;font-weight:900;line-height:1.05;letter-spacing:-.01em}
+h1,h2,h3,.disp{font-weight:900;line-height:1.08;letter-spacing:-.015em}
 .hand{font-family:Caveat,cursive;color:var(--y);font-size:26px;line-height:1}
 em{font-style:normal;background:linear-gradient(transparent 55%,var(--hl) 55%)}
-.tag{display:inline-block;background:var(--y);color:#fff;border-radius:6px;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px}
-.btn{display:block;width:100%;text-align:center;background:var(--y);color:#fff;font-weight:800;font-size:18px;padding:17px 20px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-shadow:0 6px 0 #C2570C}
-.btn:active{transform:translateY(1px)}
-.btn.ghost{background:transparent;color:var(--tx);border:1.5px solid var(--line);box-shadow:none;font-size:15px;padding:13px}
-section{padding:44px 0;border-top:1px solid var(--line)}
-h2{font-size:30px;margin-bottom:14px}
+.tag{display:inline-block;background:var(--y);color:#fff;border-radius:6px;font-weight:800;font-size:11.5px;letter-spacing:.09em;padding:5px 10px}
+.btn{display:block;width:100%;text-align:center;background:var(--y);color:#fff;font-weight:800;font-size:18px;padding:17px 20px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-shadow:0 6px 0 var(--y2)}
+.btn:active{transform:translateY(2px);box-shadow:0 4px 0 var(--y2)}
+.btn.ghost{background:#fff;color:var(--tx);border:1.5px solid var(--line);box-shadow:none;font-size:15px;padding:13px}
+section{padding:52px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section.lined{background-image:linear-gradient(#F3E7D1 1px,transparent 1px);background-size:100% 32px}
+h2{font-size:30px;margin:12px 0 12px}
 p.lead{color:var(--dim);font-size:16px}
-.small{font-size:12px;color:var(--dim)}
+.small{font-size:12.5px;color:var(--dim)}
+.center{text-align:center}
+/* topo */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,248,236,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:54px}
+.logo{display:flex;align-items:center;gap:7px;font-weight:900;font-size:15px;letter-spacing:.1em;color:var(--tx);text-decoration:none}
+.logo b{color:var(--y)}
+.top a.sup{font-size:13px;font-weight:800;color:var(--tx);text-decoration:none;border:1.5px solid var(--line);border-radius:99px;padding:6px 12px;background:#fff}
 /* hero */
-.hero{padding:26px 0 30px;position:relative;overflow:hidden}
-.hero .big{position:absolute;right:-10px;top:-10px;font-family:Caveat;font-size:200px;color:#FBE3C4;z-index:0;pointer-events:none}
-.hero > .wrap{position:relative;z-index:1}
-.brand{font-weight:800;font-size:13px;letter-spacing:.12em;color:var(--dim);margin-bottom:22px}
-.brand{display:flex;align-items:center;gap:8px;margin-bottom:6px!important}.brand b{color:var(--y)}.brand .sep{color:var(--line)}.brand .pr{font-weight:700;letter-spacing:0;color:var(--dim);font-size:12px}
-.trust{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.trust div{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;font-size:12.5px;font-weight:700;line-height:1.3}
-.hero li:before{content:"☐"!important;color:var(--tx)!important}
-.hero h1{font-size:34px;margin:12px 0 10px}
-.hero ul{list-style:none;margin:18px 0 0}
-.hero li{padding:6px 0 6px 28px;position:relative;font-size:15px}
-.hero li:before{content:"✓";position:absolute;left:0;color:var(--y);font-weight:800}
+.hero{padding:22px 0 34px;background-image:linear-gradient(#F3E7D1 1px,transparent 1px);background-size:100% 32px}
+.hero h1{font-size:33px;margin:10px 0 10px}
+.shot{position:relative;margin:22px 0 18px}
+.shot .ph{border-radius:18px;box-shadow:0 24px 50px rgba(74,52,20,.25);aspect-ratio:4/5;object-fit:cover;width:100%;background:#E9DCC4}
+.badge{position:absolute;background:#fff;border-radius:12px;box-shadow:var(--sh);padding:8px 11px;font-size:12.5px;font-weight:800;line-height:1.2;display:flex;align-items:center;gap:8px}
+.badge .n{font-family:Caveat;font-size:30px;color:var(--y);line-height:.8}
+.badge.b1{left:-6px;top:18px;transform:rotate(-3deg)}
+.badge.b2{right:-6px;bottom:22px;transform:rotate(2deg)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.stats div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;font-weight:700;color:var(--dim);line-height:1.25}
+.stats b{display:block;font-size:22px;color:var(--tx);font-weight:900}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.trust div{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;font-size:12.5px;font-weight:700;line-height:1.3}
 /* quiz */
-.quiz{background:var(--bg2);border:2px dashed var(--y);border-radius:16px;padding:20px 18px;margin-top:6px}
+.quiz,section{scroll-margin-top:64px}
+.quiz{background:var(--bg2);border:2px dashed var(--y);border-radius:18px;padding:20px 18px;margin-top:16px;box-shadow:var(--sh)}
 .bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}
 .bar i{display:block;height:100%;width:0;background:var(--y);transition:width .3s}
 .qn{font-size:12px;font-weight:800;color:var(--y);letter-spacing:.08em}
 .qt{font-size:21px;font-weight:800;margin:6px 0 14px;line-height:1.25}
-.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--tx)!important;color:var(--tx);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;font-size:16px;font-family:inherit;margin-bottom:9px;cursor:pointer}
-.opt:hover,.opt:focus{border-color:var(--y);outline:none}
-.inp{width:100%;background:#fff;border:2px solid var(--tx)!important;color:var(--tx);border:1.5px solid var(--line);border-radius:12px;padding:15px 16px;font-size:17px;font-family:inherit;margin-bottom:10px}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--tx);border:2px solid var(--tx);border-radius:12px;padding:14px 16px;font-size:16px;font-family:inherit;margin-bottom:9px;cursor:pointer;font-weight:600}
+.opt:hover,.opt:focus{border-color:var(--y);outline:none;background:#FFF4E6}
+.inp{width:100%;background:#fff;color:var(--tx);border:2px solid var(--tx);border-radius:12px;padding:15px 16px;font-size:17px;font-family:inherit;margin-bottom:10px}
 .inp:focus{border-color:var(--y);outline:none}
 .err{color:var(--r);font-size:13px;min-height:1.2em;margin-bottom:6px}
 .back{background:none;border:0;color:var(--dim);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;margin-top:4px}
-/* bump screens */
 .bp .tagb{display:inline-block;background:var(--hl);color:var(--tx);font-weight:900;font-size:11px;letter-spacing:.08em;padding:4px 9px;border-radius:6px}
-.bp h3{font-weight:900;font-size:22px;line-height:1.15;margin:10px 0 6px}
+.bp h3{font-size:22px;line-height:1.15;margin:10px 0 6px}
 .bp .why{font-size:15px;margin-bottom:10px}
 .bp .blk{background:var(--bg);border-radius:10px;padding:10px 12px;margin-bottom:8px}
 .bp .blk b{display:block;font-size:12px;letter-spacing:.06em;color:var(--y);margin-bottom:3px}
 .bp .blk p,.bp .blk li{font-size:14px}
 .bp ol{padding-left:18px}
-.hero .bp li{padding:2px 0;position:static}.hero .bp li:before{content:none!important}
 .bp .pr{font-size:13px;color:var(--dim);margin:8px 0 12px}
-/* result */
-.res h3{font-weight:900;font-size:26px;line-height:1.1;margin:8px 0 10px}
+.res h3{font-size:26px;line-height:1.1;margin:8px 0 10px}
 .paths{margin:14px 0}
 .path{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
 .path b{display:block}
 .path .n{font-family:Caveat;color:var(--y);font-size:28px;line-height:1;min-width:30px}
-.box-y{border:2px dashed var(--y);border-radius:14px;padding:14px 16px;margin:16px 0}
+.box-y{border:2px dashed var(--y);border-radius:14px;padding:14px 16px;margin:16px 0;background:#fff}
 .box-y b{color:var(--y)}
-/* content */
-.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.cat{background:var(--bg2);border:1.5px solid var(--line);border-radius:12px;padding:14px}
-.cat .disp{font-size:26px;color:var(--y)}
-.cat span{font-size:14px;font-weight:600}
-.preview{margin-top:22px;border-radius:18px;overflow:hidden;border:1.5px solid var(--line);max-width:340px;margin-left:auto;margin-right:auto;box-shadow:0 20px 50px rgba(0,0,0,.4)}
-.preview img{display:block;width:100%}
-.mold{list-style:none;counter-reset:s;margin-top:16px}
-.mold li{counter-increment:s;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
-.mold li:before{content:"☐";font-size:20px;line-height:1.1}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{font-weight:800;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";float:right;color:var(--y)}
-details[open] summary:after{content:"–"}
-details p{color:var(--dim);margin-top:8px;font-size:15px}
-.price{background:var(--bg2);border:2px solid var(--y);border-radius:18px;padding:24px 20px;text-align:center}
+/* páginas */
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 18px 22px;margin:18px -18px 0;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.pg{flex:0 0 62%;max-width:250px;scroll-snap-align:center}
+.pg .ph{border-radius:14px;box-shadow:0 12px 30px rgba(74,52,20,.22);border:1px solid var(--line);aspect-ratio:9/16;object-fit:cover;width:100%;background:#fff}
+.pg p{font-size:13px;font-weight:700;margin-top:10px;line-height:1.3}
+.pg p span{display:block;font-weight:600;color:var(--dim);font-size:12px}
+.swipe{font-family:Caveat;color:var(--y);font-size:22px;text-align:right}
+/* mídia */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}
+.duo .ph{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:var(--sh);background:#E9DCC4}
+.phone{position:relative;border-radius:26px;background:#1d1a17;padding:8px;box-shadow:0 20px 40px rgba(0,0,0,.25);aspect-ratio:4/5;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}
+.phone img{border-radius:18px;width:100%;height:auto}
+.fig{margin:20px 0}
+.fig .ph{border-radius:16px;width:100%;box-shadow:var(--sh);background:#E9DCC4}
+.fig figcaption{font-size:12.5px;color:var(--dim);margin-top:8px;text-align:center}
+.ticks{list-style:none;margin-top:8px}
+.ticks li{padding:7px 0 7px 30px;position:relative;font-size:15.5px}
+.ticks li:before{content:"✓";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:6px;background:var(--y);color:#fff;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
+/* categorias */
+.catl details{background:#fff;border:1.5px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0;overflow:hidden}
+.catl summary{display:flex;align-items:center;gap:12px;padding:14px 16px;font-weight:800;cursor:pointer;list-style:none}
+.catl summary::-webkit-details-marker{display:none}
+.catl summary .disp{font-size:26px;color:var(--y);min-width:34px}
+.catl summary small{display:block;font-weight:600;color:var(--dim);font-size:12.5px}
+.catl summary:after{content:"+";margin-left:auto;color:var(--y);font-size:22px}
+.catl details[open] summary:after{content:"–"}
+.catl ol{padding:0 16px 14px 40px;font-size:14.5px;color:var(--tx)}
+.catl ol li{padding:3px 0}
+/* anatomia */
+.anat{counter-reset:a;list-style:none;margin-top:14px}
+.anat li{counter-increment:a;display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.anat li:before{content:counter(a);font-family:Caveat;font-size:30px;color:var(--y);line-height:.9;min-width:22px}
+.anat b{display:block}
+.anat span{font-size:14px;color:var(--dim)}
+/* comparação */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.vs div{border-radius:14px;padding:14px;font-size:14px}
+.vs .a{background:#F5EEE3;color:var(--dim)}
+.vs .b{background:#fff;border:2px solid var(--y)}
+.vs h3{font-size:15px;margin-bottom:8px}
+.vs p{padding:6px 0;border-bottom:1px solid rgba(0,0,0,.06);line-height:1.3}
+.vs p:last-child{border:0}
+/* para quem */
+.who{display:grid;gap:10px;margin-top:16px}
+.who div{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.who h3{font-size:16px;margin-bottom:6px}
+.who li{font-size:14.5px;margin:4px 0 4px 18px}
+.who .no{background:#FFF7F5}
+/* complementos */
+.addons{display:grid;gap:10px;margin-top:18px}
+.addon{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;gap:12px}
+.addon .ic{font-size:24px;line-height:1}
+.addon b{display:block}
+.addon span{font-size:14px;color:var(--dim)}
+.addon .p{margin-left:auto;font-weight:900;white-space:nowrap;font-size:14px;color:var(--y)}
+/* preço */
+.price{background:var(--bg2);border:2px solid var(--y);border-radius:20px;padding:22px 20px;text-align:center;box-shadow:var(--sh)}
+.price .kit{object-position:center 18%;border-radius:14px;margin:-4px 0 16px;aspect-ratio:1/1;object-fit:cover;width:100%;background:#F5EEE3}
 .price .from{color:var(--dim);text-decoration:line-through}
 .price .v{font-weight:900;font-size:56px;line-height:1;display:inline-block;background:var(--hl);padding:4px 14px;transform:rotate(-2deg)}
 .price ul{list-style:none;text-align:left;margin:18px 0}
 .price li{padding:6px 0 6px 26px;position:relative;font-size:15px}
 .price li:before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:800}
 .warn{background:#FEF2F2;border:1.5px solid #FCA5A5;border-radius:12px;padding:14px 16px;font-size:14px;color:#7F1D1D;margin-top:18px}
+.maker{display:flex;gap:14px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px;margin-top:16px}
+.maker svg{flex:0 0 46px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:800;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--y)}
+.faq details[open] summary:after{content:"–"}
+.faq details p{color:var(--dim);margin-top:8px;font-size:15px}
 footer{padding:30px 0 110px;color:var(--dim);font-size:12px;text-align:center;border-top:1px solid var(--line)}
 footer a{color:var(--dim)}
 .dock{position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,236,.97);border-top:1px solid var(--line);padding:10px 14px;display:none;z-index:20}
 .dock.on{display:block}
 .dock .btn{max-width:560px;margin:0 auto;font-size:16px;padding:14px}
+/* intro e telas do teste */
+.intro .ph{border-radius:14px;aspect-ratio:5/4;object-fit:cover;object-position:center 30%;width:100%;margin:4px 0 14px;background:#E9DCC4}
+.intro h1{font-size:28px;margin:8px 0 8px}
+.intro .chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 14px}
+.intro .chips span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:12px;font-weight:700}
+.hi{font-family:Caveat;color:var(--y);font-size:24px;line-height:1}
+.cons{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--dim);margin:2px 0 12px;line-height:1.35;cursor:pointer}
+.cons input{width:20px;height:20px;accent-color:var(--y);flex:0 0 20px;margin-top:1px}
+.load{text-align:center;padding:14px 0}
+.load .ring{width:54px;height:54px;border-radius:50%;border:5px solid var(--line);border-top-color:var(--y);margin:6px auto 14px;animation:sp 0.9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.load li{list-style:none;font-size:15px;padding:5px 0;opacity:.25;transition:opacity .3s}
+.load li.on{opacity:1}
+.fade{animation:fd .35s ease}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 [hidden]{display:none!important}
 </style>
-<!-- Meta Pixel: trocar PIXEL_ID pelo id do conjunto de dados "Kit Meu Home Office" -->
+<!-- Meta Pixel -->
 <script>var PIXEL_ID='29099903256305298';if(/^\d+$/.test(PIXEL_ID)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView');}</script>
 <!-- UTMIFY_PIXEL -->
+<script>
+// Foto do Google Flow em assets/fotos/<nome>.jpg; se ainda não existir, usa a provisória (data-fb) ou esconde o bloco
+function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<0){img.src=fb}else{var h=img.closest('[data-opt]');if(h)h.hidden=true;else img.style.visibility='hidden'}}
+</script>
 </head>
 <body>
 
-<header class="hero"><div class="big" aria-hidden="true">72</div><div class="wrap">
-  <div class="brand"><svg viewBox="0 0 200 240" width="22" height="26" aria-hidden="true"><path d="M100 8C51 8 14 45 14 93c0 64 86 139 86 139s86-75 86-139C186 45 149 8 100 8z" fill="#F97316"/><path d="M100 50 52 92v62h34v-36h28v36h34V92z" fill="#FFF8EC"/></svg><span>ROTA <b>REMOTA</b></span><span class="sep">·</span><span class="pr">Kit Meu Home Office</span></div><div class="hand">aprenda a ganhar dinheiro de onde estiver</div>
-  <h1>Por R$ 19,90, eu te ajudo a conseguir o seu <em>home office em 2027.</em></h1>
-  <p class="lead">Responda 7 perguntas e veja por onde começar. São 72 maneiras de trabalhar de casa, cada uma com link de cadastro e passo a passo.</p>
+<div class="top"><div class="wrap">
+  <a class="logo" href="#"><svg viewBox="0 0 200 240" width="20" height="24" aria-hidden="true"><path d="M100 8C51 8 14 45 14 93c0 64 86 139 86 139s86-75 86-139C186 45 149 8 100 8z" fill="#F97316"/><path d="M100 50 52 92v62h34v-36h28v36h34V92z" fill="#FFF8EC"/></svg>ROTA <b>REMOTA</b></a>
+  <a class="sup" href="https://wa.me/5588997910423?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Kit%20Meu%20Home%20Office." target="_blank" rel="noopener">💬 Suporte</a>
+</div></div>
 
+<header class="hero" id="teste"><div class="wrap">
   <div class="quiz" id="quiz">
     <div class="bar"><i id="bar"></i></div>
     <div id="qbody"></div>
   </div>
-  <p class="small" style="margin-top:10px;text-align:center">7 perguntas · cerca de 2 minutos · sem pedir nome, e-mail ou telefone</p>
-  <ul>
-    <li>Vagas com carteira assinada, freela, canal dark e produto digital</li>
-    <li>Links oficiais conferidos e QR code em cada página</li>
-    <li>Um capítulo só para você não cair em golpe</li>
-    <li>Suporte pelo WhatsApp para tirar dúvidas do guia</li>
-  </ul>
+  <p class="small center" style="margin-top:12px"><a href="#" id="pular" style="color:var(--dim)">Prefiro ver o guia direto</a></p>
 </div></header>
 
 <section id="oferta" hidden><div class="wrap res" id="res"></div></section>
 
-<section><div class="wrap">
-  <span class="tag">O QUE TEM NO GUIA</span>
-  <h2 style="margin-top:12px">72 caminhos, <em>8 áreas</em></h2>
-  <p class="lead">Você escolhe o que combina com o seu tempo, o seu equipamento e o que você já sabe fazer.</p>
-  <div class="cats">
-    <div class="cat"><div class="disp">12</div><span>Emprego CLT remoto</span></div>
-    <div class="cat"><div class="disp">14</div><span>Freela de serviços</span></div>
-    <div class="cat"><div class="disp">10</div><span>Produtos digitais e infoprodutos</span></div>
-    <div class="cat"><div class="disp">9</div><span>Tecnologia e IA</span></div>
-    <div class="cat"><div class="disp">8</div><span>Conteúdo e canais dark</span></div>
-    <div class="cat"><div class="disp">7</div><span>Ensino online</span></div>
-    <div class="cat"><div class="disp">7</div><span>Vender pela internet</span></div>
-    <div class="cat"><div class="disp">5</div><span>Carreiras com registro e concursos</span></div>
+<div id="conteudo" hidden>
+<section id="paginas" class="lined"><div class="wrap">
+  <span class="tag">POR DENTRO DO GUIA</span>
+  <h2>Folheie um capítulo <em>de verdade</em></h2>
+  <p class="lead">Este é o capítulo 01 completo, Atendente de SAC home office: 9 páginas. Todos os 72 trabalhos seguem o mesmo padrão.</p>
+  <div class="reel" aria-label="Páginas do capítulo 01">
+    <div class="pg"><img class="ph" src="assets/paginas/capa.jpg" alt="Capa do guia" loading="lazy"><p>Capa<span>Kit Meu Home Office</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p1.jpg" alt="Página 1: resumo e salário" loading="lazy"><p>Pág. 1 · Resumo<span>quanto paga, com fonte e data</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p2.jpg" alt="Página 2: como é o trabalho" loading="lazy"><p>Pág. 2 · Como é o dia a dia<span>jornada, pausas, o que você faz</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p3.jpg" alt="Página 3: requisitos" loading="lazy"><p>Pág. 3 · Requisitos<span>tirados de vagas reais</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p4.jpg" alt="Página 4: onde se cadastrar com QR codes" loading="lazy"><p>Pág. 4 · Onde se cadastrar<span>6 links oficiais com QR code</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p5.jpg" alt="Página 5: passo a passo semana 1" loading="lazy"><p>Pág. 5 · Passo a passo<span>dia a dia, semana 1</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p6.jpg" alt="Página 6: passo a passo semana 2" loading="lazy"><p>Pág. 6 · Passo a passo<span>até a primeira entrevista</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p7.jpg" alt="Página 7: modelo de currículo" loading="lazy"><p>Pág. 7 · Currículo pronto<span>é só trocar seus dados</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p8.jpg" alt="Página 8: testes e entrevista" loading="lazy"><p>Pág. 8 · Testes e entrevista<span>o que cai e como se preparar</span></p></div>
+    <div class="pg"><img class="ph" src="assets/paginas/p9.jpg" alt="Página 9: golpes e checklist" loading="lazy"><p>Pág. 9 · Golpes e checklist<span>sinais de alerta da área</span></p></div>
   </div>
-  <div class="preview"><img src="assets/pagina-exemplo.png" alt="Exemplo de página do guia: Atendente de SAC home office" loading="lazy"></div>
-  <p class="small" style="text-align:center;margin-top:10px">Página do capítulo 01 (modelo)</p>
+  <div class="swipe">arraste para o lado →</div>
 </div></section>
 
-<section><div class="wrap">
+<section class="alt"><div class="wrap">
+  <span class="tag">DO JEITO QUE FOR MELHOR</span>
+  <h2>Leia no celular ou <em>imprima e risque</em></h2>
+  <div class="duo">
+    <div data-opt><img class="ph" src="assets/fotos/celular.jpg" onerror="this.outerHTML='<div class=&quot;phone&quot;><img src=&quot;assets/paginas/p1.jpg&quot; alt=&quot;Guia aberto no celular&quot;></div>'" alt="Pessoa lendo o guia no celular" loading="lazy"></div>
+    <div data-opt><img class="ph" src="assets/fotos/tablet.jpg" data-fb="assets/fotos/temp-tablet.jpg" onerror="phx(this)" alt="Marcando o checklist do guia no tablet" loading="lazy"></div>
+  </div>
+  <ul class="ticks">
+    <li><b>No celular:</b> toque no link e já cai na página de cadastro.</li>
+    <li><b>Impresso:</b> aponte a câmera para o QR code ao lado de cada link.</li>
+    <li><b>No tablet:</b> marque o checklist de cada capítulo conforme avança.</li>
+  </ul>
+</div></section>
+
+<section class="lined"><div class="wrap">
+  <span class="tag">OS 72 CAMINHOS</span>
+  <h2>Veja a lista <em>completa</em></h2>
+  <p class="lead">Toque em cada área para ver os trabalhos. Tem opção para quem só tem celular e para quem já tem experiência.</p>
+  <div class="catl" style="margin-top:18px">
+    <details><summary><span class="disp">12</span><span>Emprego CLT remoto<small>carteira assinada, de casa</small></span></summary><ol start="1"><li>Atendente de SAC por chat e telefone</li><li>Vendas e telemarketing remoto</li><li>Suporte técnico nível 1</li><li>Assistente administrativo remoto</li><li>Cobrança e negociação</li><li>Backoffice e cadastro</li><li>Atendente de e-commerce e marketplace</li><li>Atendimento bilíngue</li><li>Intérprete remoto</li><li>Agendamento para clínicas</li><li>Moderador de conteúdo</li><li>Estágio e jovem aprendiz remoto</li></ol></details>
+    <details><summary><span class="disp">14</span><span>Freela de serviços<small>clientes pelo Brasil e de fora</small></span></summary><ol start="13"><li>Assistente virtual</li><li>Digitação e entrada de dados</li><li>Transcrição de áudio</li><li>Legendagem</li><li>Tradução e revisão</li><li>Redator iniciante</li><li>Social media</li><li>Designer de posts no Canva</li><li>Edição de vídeo curto</li><li>Atendimento de WhatsApp para pequenos negócios</li><li>Formatação ABNT</li><li>Criação de apresentações</li><li>Edição de fotos de produto</li><li>Locução e dublagem</li></ol></details>
+    <details><summary><span class="disp">7</span><span>Ensino online<small>use o que você já sabe</small></span></summary><ol start="27"><li>Aulas particulares de reforço</li><li>Professor de idiomas</li><li>Tutor EAD</li><li>Corretor de redação</li><li>Aulas de música online</li><li>Personal trainer online (CREF)</li><li>Saúde em teleatendimento (com registro)</li></ol></details>
+    <details><summary><span class="disp">9</span><span>Tecnologia e IA<small>vários sem precisar programar</small></span></summary><ol start="34"><li>Avaliador de buscas e anúncios</li><li>Anotação de dados e treino de IA</li><li>Testador de sites e apps</li><li>Testador de jogos</li><li>Help desk de TI</li><li>Sites sem código</li><li>Chatbots e automações para negócios</li><li>Programador iniciante</li><li>Analista de dados iniciante</li></ol></details>
+    <details><summary><span class="disp">8</span><span>Conteúdo e canais dark<small>vídeo sem aparecer</small></span></summary><ol start="43"><li>Canal dark no YouTube</li><li>Página dark no TikTok e Reels</li><li>Shorts com IA (roteiro, voz e edição)</li><li>Criador de UGC para marcas</li><li>Podcast e cortes</li><li>Roteirista para outros canais</li><li>Editor de canal dark para terceiros</li><li>Gestor de comunidades</li></ol></details>
+    <details><summary><span class="disp">10</span><span>Produtos digitais e infoprodutos<small>do primeiro e-book ao afiliado</small></span></summary><ol start="51"><li>Primeiro infoproduto low ticket</li><li>Curso curto em vídeo</li><li>Afiliado de produtos digitais</li><li>Coprodução</li><li>Modelos e presets digitais</li><li>Gestor de tráfego iniciante</li><li>Suporte e área de membros para produtores</li><li>Copywriter de páginas de venda</li><li>Ilustração e arte digital</li><li>Mini app com IA por assinatura</li></ol></details>
+    <details><summary><span class="disp">7</span><span>Vender pela internet<small>com ou sem estoque</small></span></summary><ol start="61"><li>Revenda por catálogo online</li><li>Vendedor em marketplace</li><li>Artesanato vendido online</li><li>SDR e closer comissionado</li><li>Gestor de e-commerce</li><li>Pesquisas pagas e teste de produtos (ganho baixo, dito com clareza)</li><li>Microtarefas (ganho baixo, dito com clareza)</li></ol></details>
+    <details><summary><span class="disp">5</span><span>Carreira com registro e concursos<small>para quem tem formação</small></span></summary><ol start="68"><li>Corretor de imóveis online (CRECI)</li><li>Corretor de seguros (SUSEP)</li><li>Assistente contábil e financeiro remoto</li><li>Trabalhar de casa para empresa de fora</li><li>Concursos com teletrabalho</li></ol></details>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
   <span class="tag">CADA TRABALHO VEM COM</span>
-  <h2 style="margin-top:12px">Do zero ao <em>primeiro cadastro</em></h2>
-  <ol class="mold">
-    <li>O que é e para quem é</li>
-    <li>Quanto costuma pagar, com fonte e data</li>
-    <li>Requisitos reais, tirados de anúncios atuais</li>
-    <li>Onde se cadastrar: links oficiais + QR code</li>
-    <li>Passo a passo com as telas de cadastro</li>
-    <li>Currículo ou perfil pronto para copiar</li>
-    <li>Dicas para ser aprovado</li>
-    <li>Golpes daquela área</li>
+  <h2>Do zero ao <em>primeiro cadastro</em></h2>
+  <figure class="fig" data-opt><img class="ph" src="assets/fotos/capitulo.jpg" onerror="phx(this)" alt="Guia impresso em uso com anotações e post-its" loading="lazy"></figure>
+  <ol class="anat">
+    <li><div><b>O que é e para quem é</b><span>em linguagem simples, sem enrolação</span></div></li>
+    <li><div><b>Quanto costuma pagar</b><span>com a fonte e a data da pesquisa</span></div></li>
+    <li><div><b>Requisitos reais</b><span>tirados de anúncios ativos, não de achismo</span></div></li>
+    <li><div><b>Onde se cadastrar</b><span>links oficiais conferidos, com QR code</span></div></li>
+    <li><div><b>Passo a passo dia a dia</b><span>o que fazer em cada dia da primeira semana</span></div></li>
+    <li><div><b>Currículo ou perfil pronto</b><span>modelo para copiar e trocar seus dados</span></div></li>
+    <li><div><b>Testes e entrevista</b><span>o que costuma cair e como se preparar</span></div></li>
+    <li><div><b>Golpes daquela área</b><span>e o checklist para seguir</span></div></li>
   </ol>
 </div></section>
 
-<section id="preco"><div class="wrap">
+<section class="lined"><div class="wrap">
+  <span class="tag">A DIFERENÇA</span>
+  <h2>Procurar sozinho <em>ou com um mapa</em></h2>
+  <div class="vs">
+    <div class="a"><h3>Sozinho</h3><p>Pesquisa "trabalho em casa" e cai em propaganda</p><p>Não sabe quais sites são oficiais</p><p>Manda o mesmo currículo para tudo</p><p>Corre risco de pagar "taxa de cadastro"</p><p>Desiste sem saber o próximo passo</p></div>
+    <div class="b"><h3>Com o guia</h3><p>72 caminhos organizados por área</p><p>Links oficiais conferidos, com data</p><p>Currículo pronto para cada trabalho</p><p>Sinais de golpe em cada capítulo</p><p>Passo a passo do dia 1 em diante</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <span class="tag">PARA QUEM É</span>
+  <h2>Feito para quem quer <em>começar do jeito certo</em></h2>
+  <figure class="fig" data-opt><img class="ph" src="assets/fotos/rotina.jpg" onerror="phx(this)" alt="Cantinho de home office simples em casa" loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></figure>
+  <div class="who">
+    <div><h3>✅ É para você se...</h3><ul><li>nunca trabalhou de casa e não sabe por onde começar</li><li>quer carteira assinada sem sair de casa</li><li>quer uma renda extra com freela ou internet</li><li>tem medo de cair em golpe</li><li>está voltando ao mercado depois de um tempo parado</li></ul></div>
+    <div class="no"><h3>❌ Não é para você se...</h3><ul><li>procura dinheiro rápido sem esforço</li><li>quer que alguém consiga a vaga por você</li><li>não vai reservar nem 30 minutos por dia para seguir os passos</li></ul></div>
+  </div>
+</div></section>
+
+<section class="lined"><div class="wrap">
+  <span class="tag">COMPLEMENTOS OPCIONAIS</span>
+  <h2>Quer ir <em>mais rápido?</em></h2>
+  <p class="lead">Aparecem na página de pagamento. Você marca só o que fizer sentido.</p>
+  <div class="addons">
+    <div class="addon"><div class="ic">🧭</div><div><b>Trilha da sua profissão</b><span>os trabalhos de casa que aproveitam o que você já sabe, entre 24 profissões</span></div><div class="p">+14,90</div></div>
+    <div class="addon"><div class="ic">🤝</div><div><b>Rede de Contatos Home Office</b><span>canais oficiais das maiores empresas de RH, mensagens para recrutadores e Grupo de Vagas no WhatsApp</span></div><div class="p">+17,90</div></div>
+    <div class="addon"><div class="ic">🤖</div><div><b>Kit IA do Currículo</b><span>comandos prontos que adaptam seu currículo a cada vaga em 1 minuto</span></div><div class="p">+14,90</div></div>
+    <div class="addon"><div class="ic">✅</div><div><b>Trilha Automatizada</b><span>planilha com 120 tarefas de menos de 3 minutos, para marcar todo dia</span></div><div class="p">+9,90</div></div>
+    <div class="addon"><div class="ic">🎨</div><div><b>Kit Marca Pessoal</b><span>currículo visual, banner do LinkedIn e posts prontos no Canva</span></div><div class="p">+12,90</div></div>
+  </div>
+</div></section>
+
+<section id="preco" class="alt"><div class="wrap">
   <div class="price">
+    <img class="kit" src="assets/fotos/kit.jpg" data-fb="assets/paginas/capa.jpg" onerror="phx(this)" alt="Kit Meu Home Office: guia impresso, celular e planilha" loading="lazy">
     <span class="tag">KIT MEU HOME OFFICE</span>
     <p class="from" style="margin-top:14px">De R$ 47,00</p>
     <div class="v">R$ 19,90</div>
     <p class="small">pagamento único · PDF para ler no celular ou imprimir</p>
     <ul>
-      <li>72 maneiras de trabalhar de casa</li>
+      <li>72 maneiras de trabalhar de casa, em 8 áreas</li>
+      <li>Links oficiais conferidos, com QR code</li>
       <li>Parte "Comece aqui": documentos, currículo base, LinkedIn</li>
       <li>Bônus: Plano de 30 dias com planilha de candidaturas</li>
       <li>Acesso no e-mail e no WhatsApp logo após o pagamento</li>
@@ -178,9 +319,13 @@ footer a{color:var(--dim)}
     <div class="trust"><div>🔒 Pagamento seguro pela Cakto, no Pix ou cartão</div><div>✅ Garantia de 7 dias</div><div>💬 Suporte pelo WhatsApp</div><div>📅 Links conferidos em dez/2026</div></div>
   </div>
   <div class="warn"><b>Importante:</b> isto é um guia, não uma vaga de emprego. Nós não contratamos e não garantimos contratação nem renda. O guia mostra os caminhos, onde se cadastrar e como se preparar; o resultado depende de você.</div>
+  <div class="maker">
+    <svg viewBox="0 0 200 240" width="46" height="55" aria-hidden="true"><path d="M100 8C51 8 14 45 14 93c0 64 86 139 86 139s86-75 86-139C186 45 149 8 100 8z" fill="#F97316"/><path d="M100 50 52 92v62h34v-36h28v36h34V92z" fill="#FFF8EC"/></svg>
+    <div><b>Quem faz o guia</b><p class="small" style="color:var(--tx)">A Rota Remota é um projeto de <a href="https://instagram.com/yannzheus" target="_blank" rel="noopener" style="color:var(--y);font-weight:800">@yannzheus</a>. Cada link é aberto e conferido antes de entrar no guia, com a data anotada. Ficou com dúvida? Chama no WhatsApp.</p></div>
+  </div>
 </div></section>
 
-<section><div class="wrap">
+<section class="faq"><div class="wrap">
   <h2>Dúvidas</h2>
   <details><summary>Preciso ter computador?</summary><p>Não para todos. O guia mostra em cada trabalho o que precisa: alguns dão para começar só com o celular.</p></details>
   <details><summary>Serve para quem nunca trabalhou de casa?</summary><p>Sim. A parte "Comece aqui" parte do zero: documentos, e-mail, currículo base e como montar a rotina de candidaturas.</p></details>
@@ -189,6 +334,8 @@ footer a{color:var(--dim)}
   <details><summary>Tem suporte?</summary><p>Tem. Dúvidas sobre o guia são respondidas pelo WhatsApp <a href="https://wa.me/5588997910423?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Kit%20Meu%20Home%20Office." target="_blank" rel="noopener" style="color:var(--y);font-weight:700">(88) 99791-0423</a>.</p></details>
   <details><summary>Vocês garantem que eu vou conseguir um trabalho?</summary><p>Não. Ninguém sério garante isso. O guia encurta o caminho e evita golpes; candidatar-se e se preparar é com você.</p></details>
 </div></section>
+
+</div>
 
 <footer><div class="wrap">
   Suporte: <a href="https://wa.me/5588997910423" target="_blank" rel="noopener">WhatsApp (88) 99791-0423</a><br><b>Rota Remota</b> · aprenda a ganhar dinheiro de onde estiver<br>Kit Meu Home Office · criado por <a href="https://instagram.com/yannzheus" target="_blank" rel="noopener">@yannzheus</a><br>
@@ -200,6 +347,7 @@ footer a{color:var(--dim)}
 <script>
 (function(){
   var CHECKOUT='CHECKOUT_URL'; // link do Kit na Cakto
+  var LEAD_URL=''; // endereço do Apps Script que grava os leads na planilha (vazio = só guarda no aparelho)
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
   function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -256,7 +404,10 @@ footer a{color:var(--dim)}
       b:'Em uma tarde seu perfil fica com cara de profissional, sem precisar contratar designer.',p:'12,90'}
   };
   var Q=[
-    {k:'prof',t:'Qual a sua profissão ou o que você faz hoje?',open:true,ph:'Ex.: professora, vendedor, estudante, do lar'},
+    {intro:true},
+    {k:'nome',t:'Pra começar: como você gosta de ser chamado(a)?',open:true,ph:'Seu primeiro nome',max:30},
+    {k:'wpp',tel:true,t:function(){return 'Prazer, '+esc(pn())+'! Qual o seu WhatsApp?'},sub:'É por lá que mandamos o seu resultado e falamos com você se tiver dúvida.'},
+    {k:'prof',t:function(){return pn()+', qual a sua profissão ou o que você faz hoje?'},open:true,ph:'Ex.: professora, vendedor, estudante, do lar'},
     {bump:'trilha'},
     {k:'quer',t:'O que você mais quer agora?',o:['Emprego de casa com carteira assinada','Fazer trabalhos como freelancer','Criar minha renda na internet','Qualquer coisa que dê para começar']},
     {k:'tempo',t:'Quanto tempo por dia você tem?',o:['Até 2 horas','De 2 a 4 horas','6 horas ou mais']},
@@ -269,14 +420,36 @@ footer a{color:var(--dim)}
     {k:'esc',t:'Até onde você estudou?',o:['Ensino fundamental','Ensino médio','Faculdade ou técnico']},
     {bump:'marca'}
   ];
-  var NQ=Q.filter(function(x){return !x.bump}).length;
-  function qnum(){var c=0;for(var k=0;k<=i;k++)if(!Q[k].bump)c++;return c}
+  var NQ=Q.filter(function(x){return !x.bump&&!x.intro}).length;
+  function qnum(){var c=0;for(var k=0;k<=i;k++)if(!Q[k].bump&&!Q[k].intro)c++;return c}
+  function pn(){return (A.nome||'').split(' ')[0]}
+  function tt(q){return typeof q.t==='function'?q.t():q.t}
+  function dig(v){return String(v||'').replace(/\D/g,'')}
+  function mask(v){var d=dig(v).slice(0,11);if(d.length<3)return d.length?'('+d:'';var r='('+d.slice(0,2)+') ';if(d.length<=6)return r+d.slice(2);if(d.length<=10)return r+d.slice(2,6)+'-'+d.slice(6);return r+d.slice(2,7)+'-'+d.slice(7)}
+  var UTM={};location.search.replace(/^\?/,'').split('&').forEach(function(kv){var p=kv.split('=');if(/^utm_|^fbclid$/.test(p[0]))UTM[p[0]]=decodeURIComponent(p[1]||'')});
+  function sendLead(etapa){
+    var d={etapa:etapa,nome:A.nome||'',whatsapp:'55'+dig(A.wpp),profissao:A.prof||'',quer:A.quer||'',tempo:A.tempo||'',equipamento:A.equip||'',experiencia:A.exp||'',trava:A.trava||'',escolaridade:A.esc||'',trilha:trilha(A.prof)||'',pagina:location.href.split('?')[0],quando:new Date().toISOString()};
+    for(var k in UTM)d[k]=UTM[k];
+    ls('kmho_lead',JSON.stringify(d));
+    if(LEAD_URL){try{fetch(LEAD_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d),keepalive:true})}catch(e){}}
+  }
   var A={},i=0,started=false,body=document.getElementById('qbody'),bar=document.getElementById('bar');
 
   function render(){
     var q=Q[i];
     bar.style.width=((qnum()-(q.bump?0:1))/NQ*100)+'%';
     var h;
+    if(q.intro){
+      bar.parentNode.style.visibility='hidden';
+      h='<div class="intro"><div class="hand">aprenda a ganhar dinheiro de onde estiver</div>'+
+        '<h1>Por R$ 19,90, eu te ajudo a conseguir o seu <em>home office em 2027.</em></h1>'+
+        '<img class="ph" src="assets/fotos/hero.jpg" data-fb="assets/fotos/temp-hero.jpg" onerror="phx(this)" alt="Guia Kit Meu Home Office impresso, aberto na mesa">'+
+        '<p class="lead">Faça o teste de 2 minutos e descubra qual dos <b>72 jeitos de trabalhar de casa</b> combina com você.</p>'+
+        '<div class="chips"><span>⏱ 2 minutos</span><span>🧭 resultado na hora</span><span>📄 guia personalizado</span></div>'+
+        '<button class="btn" id="qn">Começar o teste →</button></div>';
+      body.innerHTML=h;body.className='fade';document.getElementById('qn').onclick=function(){fb('trackCustom','QuizStart');started=true;i++;render()};return;
+    }
+    bar.parentNode.style.visibility='';
     if(q.bump){var b=B[q.bump];
       fb('trackCustom','BumpView',{bump:q.bump});
       h='<div class="bp"><span class="tagb">ACHAMOS QUE É PARA VOCÊ</span><h3>'+b.t()+'</h3><p class="why">'+b.w()+'</p>'+
@@ -286,22 +459,34 @@ footer a{color:var(--dim)}
         '<p class="pr">Aparece para você marcar na página de pagamento, por <b>+R$ '+b.p+'</b>. É opcional.</p>'+
         '<button class="btn" id="qn">Entendi, continuar →</button></div>';
     } else {
-      h='<div class="qn">PERGUNTA '+qnum()+' DE '+NQ+'</div><div class="qt">'+q.t+'</div>';
-      if(q.open){h+='<input class="inp" id="qi" maxlength="60" autocomplete="off" placeholder="'+q.ph+'" value="'+esc(A[q.k]||'')+'"><div class="err" id="qe"></div><button class="btn" id="qn">Continuar →</button>'}
+      h='<div class="qn">PASSO '+qnum()+' DE '+NQ+'</div><div class="qt">'+tt(q)+'</div>'+(q.sub?'<p class="small" style="margin:-6px 0 12px">'+q.sub+'</p>':'');
+      if(q.tel){h+='<input class="inp" id="qi" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(DDD) 9 0000-0000" value="'+esc(mask(A.wpp||''))+'">'+
+        '<label class="cons"><input type="checkbox" id="qc"'+(A.ok?' checked':'')+'><span>Autorizo a Rota Remota a me chamar no WhatsApp sobre o meu resultado e o Kit Meu Home Office. Posso pedir para sair a qualquer momento. Seus dados não são vendidos nem repassados.</span></label>'+
+        '<div class="err" id="qe"></div><button class="btn" id="qn">Continuar →</button>'}
+      else if(q.open){h+='<input class="inp" id="qi" maxlength="60" autocomplete="off" placeholder="'+q.ph+'" maxlength="'+(q.max||60)+'" value="'+esc(A[q.k]||'')+'"><div class="err" id="qe"></div><button class="btn" id="qn">Continuar →</button>'}
       else{q.o.forEach(function(o,j){h+='<button class="opt" data-j="'+j+'">'+o+'</button>'})}
     }
-    if(i>0)h+='<button class="back" id="qb">← voltar</button>';
+    if(i>1)h+='<button class="back" id="qb">← voltar</button>';
     body.innerHTML=h;
+    body.className='';void body.offsetWidth;body.className='fade';
     if(q.bump){document.getElementById('qn').onclick=next}
+    else if(q.tel){var ti=document.getElementById('qi');ti.oninput=function(){ti.value=mask(ti.value)};
+      function gt(){var d=dig(ti.value),e=document.getElementById('qe');
+        if(d.length<10||d.length>11){e.textContent='Confere o número com DDD, por favor.';ti.focus();return}
+        if(!document.getElementById('qc').checked){e.textContent='Marque a autorização para receber o resultado no WhatsApp.';return}
+        A.wpp=d;A.ok=true;sendLead('contato');
+        try{if(window.fbq){fbq('init',PIXEL_ID,{ph:'55'+d,fn:pn().toLowerCase(),country:'br'});fbq('track','Lead',{content_name:'quiz_contato'})}}catch(x){}
+        next()}
+      document.getElementById('qn').onclick=gt;ti.onkeydown=function(e){if(e.key==='Enter')gt()};}
     else if(q.open){var inp=document.getElementById('qi');
-      function go(){var v=inp.value.trim();if(v.length<2){document.getElementById('qe').textContent='Escreve sua profissão (ou "estudante", "do lar"...).';inp.focus();return}A[q.k]=v;next()}
+      function go(){var v=inp.value.trim();if(v.length<2){document.getElementById('qe').textContent=q.k==='nome'?'Escreve seu nome, por favor.':'Escreve sua profissão (ou "estudante", "do lar"...).';inp.focus();return}A[q.k]=v;next()}
       document.getElementById('qn').onclick=go;inp.onkeydown=function(e){if(e.key==='Enter')go()};}
     else{body.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){A[q.k]=q.o[+b.dataset.j];next()}})}
     var bb=document.getElementById('qb');if(bb)bb.onclick=function(){i--;render()};
+    if(i>1&&!q.bump){var f=body.querySelector('.inp');if(f)setTimeout(function(){f.focus()},50)}
     if(i>0)document.getElementById('quiz').scrollIntoView({block:'start',behavior:'smooth'});
   }
   function next(){
-    if(!started){started=true;fb('trackCustom','QuizStart')}
     if(!Q[i].bump)fb('trackCustom','QuizStep',{step:qnum()});
     i++; if(i<Q.length)render(); else done();
   }
@@ -320,13 +505,21 @@ footer a{color:var(--dim)}
 
   function done(){
     bar.style.width='100%';
+    var steps=['Lendo suas respostas','Separando os caminhos para '+esc(A.prof),'Montando o seu guia personalizado'];
+    body.innerHTML='<div class="load fade"><div class="ring"></div><div class="qt" style="margin:0 0 8px">Só um instante, '+esc(pn())+'...</div><ul>'+steps.map(function(x){return '<li>✓ '+x+'</li>'}).join('')+'</ul></div>';
+    var lis=body.querySelectorAll('.load li');[0,1,2].forEach(function(k){setTimeout(function(){lis[k].classList.add('on')},500+k*700)});
+    setTimeout(result,2700);
+  }
+  function result(){
     var prof=A.prof,tr=trilha(prof),p=caminhos();
-    ls('kmho_prof',prof);ls('kmho_trilha',tr||'Geral');
-    fb('track','Lead',{content_name:'quiz',trilha:tr||'Geral'});
-    body.innerHTML='<div class="qn">PRONTO!</div><div class="qt">Seu resultado está logo abaixo ↓</div>';
+    ls('kmho_prof',prof);ls('kmho_trilha',tr||'Geral');ls('kmho_nome',A.nome||'');
+    sendLead('completo');
+    fb('trackCustom','QuizComplete',{trilha:tr||'Geral'});
+    body.innerHTML='<div class="fade"><div class="qn">PRONTO, '+esc(pn()).toUpperCase()+'!</div><div class="qt">Seu resultado está logo abaixo ↓</div></div>';
+    document.getElementById('conteudo').hidden=false;
     var h='<span class="tag">SEU RESULTADO</span>'+
       '<h3>Guia personalizado para <em>'+esc(prof)+'</em></h3>'+
-      '<p class="lead">Pelas suas respostas, estes são 3 caminhos para você começar primeiro:</p><div class="paths">';
+      '<p class="lead">'+esc(pn())+', pelas suas respostas, estes são 3 caminhos para você começar primeiro:</p><div class="paths">';
     p.forEach(function(x,j){h+='<div class="path"><div class="n">0'+(j+1)+'</div><div><b>'+x[0]+'</b><span class="small">'+x[1]+'</span></div></div>'});
     h+='</div><p class="lead">Eles estão no <b>Kit Meu Home Office</b>, com onde se cadastrar, passo a passo e currículo pronto, junto com outras 69 maneiras de trabalhar de casa.</p>'+
       '<div class="box-y"><b>Kit personalizado para '+esc(prof)+'</b><br><span class="small" style="color:var(--tx)">Na página de pagamento, marque a <b>Trilha da sua profissão</b> (+R$ 14,90): os trabalhos de casa que aproveitam o que você já sabe, '+(tr?'da trilha <b>'+tr+'</b>':'da trilha mais próxima da sua área')+', com currículo e perfil prontos. São 24 trilhas por profissão.</span></div>'+
@@ -350,10 +543,11 @@ footer a{color:var(--dim)}
   }
   wire(document);
   render();
+  document.getElementById('pular').onclick=function(e){e.preventDefault();fb('trackCustom','SkipQuiz');var c=document.getElementById('conteudo');c.hidden=false;this.parentNode.hidden=true;c.scrollIntoView({behavior:'smooth'})};
 
   // barra fixa depois do quiz
   var dock=document.getElementById('dock');
-  window.addEventListener('scroll',function(){dock.classList.toggle('on',window.scrollY>900)},{passive:true});
+  window.addEventListener('scroll',function(){dock.classList.toggle('on',!document.getElementById('conteudo').hidden&&window.scrollY>900)},{passive:true});
 })();
 </script>
 </body>
