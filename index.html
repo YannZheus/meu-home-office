@@ -348,7 +348,7 @@ function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<
 <script>
 (function(){
   var CHECKOUT='https://pay.cakto.com.br/d6gcoq8_1398313'; // link do Kit na Cakto
-  var LEAD_URL=''; // endereço do Apps Script que grava os leads na planilha (vazio = só guarda no aparelho)
+  var LEAD_URL='https://script.google.com/macros/s/AKfycbwVykWrsmYtFT1WTCQPvm1MDl1HZcNhz7l0xyJm_6kxXgNYXzCYjSqQrVuhEMHsRFajSw/exec'; // endereço do Apps Script que grava os leads na planilha (vazio = só guarda no aparelho)
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
   function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
