@@ -538,7 +538,7 @@ function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<
       if(a.dataset.w)return;a.dataset.w=1;
       if(/CHECKOUT_URL/.test(a.getAttribute('href')))a.href=CHECKOUT;
       if(qs)a.href+=(a.href.indexOf('?')>-1?'&':'?')+qs;
-      a.addEventListener('click',function(){fb('track','InitiateCheckout',{value:19.90,currency:'BRL'})});
+      a.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{value:19.90,currency:'BRL'})});
     });
   }
   wire(document);
@@ -549,6 +549,20 @@ function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<
   var dock=document.getElementById('dock');
   window.addEventListener('scroll',function(){dock.classList.toggle('on',!document.getElementById('conteudo').hidden&&window.scrollY>900)},{passive:true});
 })();
+</script>
+<script>
+// guarda o fbclid da 1a visita (7 dias) e devolve aos links da Cakto quando a pessoa volta sem clicar no anuncio
+(function(){try{
+  var K='fbclid_1a',D=7*864e5,now=Date.now(),f=new URLSearchParams(location.search).get('fbclid');
+  if(f){localStorage.setItem(K,JSON.stringify({v:f,t:now}))}
+  else{var s=JSON.parse(localStorage.getItem(K)||'null');if(s&&now-s.t<D)f=s.v;
+    if(!f){var m=document.cookie.match(/(?:^|; )_fbc=fb\.\d+\.(\d+)\.([^;]+)/);if(m&&now-(+m[1])<D)f=decodeURIComponent(m[2])}}
+  if(!f)return;
+  function fix(a){try{var u=new URL(a.href);if(!u.searchParams.get('fbclid')){u.searchParams.set('fbclid',f);a.href=u.toString()}}catch(e){}}
+  function all(){document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(fix)}
+  all();setTimeout(all,1500);setTimeout(all,4000);
+  document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="pay.cakto.com.br"]');if(a)fix(a)},true);
+}catch(e){}})();
 </script>
 </body>
 </html>
