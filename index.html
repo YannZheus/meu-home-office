@@ -553,7 +553,7 @@ function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<
 <script>
 // guarda o fbclid da 1a visita (7 dias) e devolve aos links da Cakto quando a pessoa volta sem clicar no anuncio
 (function(){try{
-  var K='fbclid_1a',D=7*864e5,now=Date.now(),f=new URLSearchParams(location.search).get('fbclid');
+  var K='fbclid_1a'+location.pathname,D=7*864e5,now=Date.now(),f=new URLSearchParams(location.search).get('fbclid');
   if(f){localStorage.setItem(K,JSON.stringify({v:f,t:now}))}
   else{var s=JSON.parse(localStorage.getItem(K)||'null');if(s&&now-s.t<D)f=s.v;
     if(!f){var m=document.cookie.match(/(?:^|; )_fbc=fb\.\d+\.(\d+)\.([^;]+)/);if(m&&now-(+m[1])<D)f=decodeURIComponent(m[2])}}
