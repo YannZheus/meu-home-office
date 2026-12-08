@@ -184,6 +184,8 @@ footer a{color:var(--dim)}
 // Foto do Google Flow em assets/fotos/<nome>.jpg; se ainda não existir, usa a provisória (data-fb) ou esconde o bloco
 function phx(img){var fb=img.getAttribute('data-fb');if(fb&&img.src.indexOf(fb)<0){img.src=fb}else{var h=img.closest('[data-opt]');if(h)h.hidden=true;else img.style.visibility='hidden'}}
 </script>
+<!-- Pixel UTMify (funil: visitas e IC no painel da UTMify; sem envio ao Meta) -->
+<script>window.pixelId="6b181202b2a7264bea9a0f9d";(function(){var a=document.createElement("script");a.setAttribute("async","");a.setAttribute("defer","");a.setAttribute("src","https://cdn.utmify.com.br/scripts/pixel/pixel.js");document.head.appendChild(a);})();</script>
 </head>
 <body>
 
